@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+    <p id="catFact"></p>
+    <header>
+        <h2>
+            Currency Conveter
+        </h2>
+    </header>
+    <main>
+        <p id="textEnter">Enter Amount</p>
+        <input type="number" placeholder="Amount to change" id="Enter">
+        <br />
+        <p>From</p>
+        <img alt="" id="fromFlag">
+
+        <select id="From">
+            <option disabled selected>Select Currency</option>
+            <option value="INR">INR</option>
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+            <option value="JPY">JPY</option>
+            <option value="CNY">CNY</option>
+            <option value="AUD">AUD</option>
+            <option value="CAD">CAD</option>
+            <option value="CHF">CHF</option>
+            <option value="HKD">HKD</option>
+            <option value="SGD">SGD</option>
+            <option value="SEK">SEK</option>
+            <option value="NOK">NOK</option>
+            <option value="DKK">DKK</option>
+            <option value="NZD">NZD</option>
+            <option value="KRW">KRW</option>
+            <option value="THB">THB</option>
+            <option value="MYR">MYR</option>
+            <option value="IDR">IDR</option>
+            <option value="PHP">PHP</option>
+            <option value="PKR">PKR</option>
+            <option value="BDT">BDT</option>
+            <option value="LKR">LKR</option>
+            <option value="NPR">NPR</option>
+            <option value="AED">AED</option>
+            <option value="SAR">SAR</option>
+            <option value="QAR">QAR</option>
+            <option value="OMR">OMR</option>
+            <option value="KWD">KWD</option>
+            <option value="BHD">BHD</option>
+            <option value="ZAR">ZAR</option>
+            <option value="NGN">NGN</option>
+            <option value="KES">KES</option>
+            <option value="EGP">EGP</option>
+            <option value="MAD">MAD</option>
+            <option value="DZD">DZD</option>
+            <option value="TRY">TRY</option>
+            <option value="RUB">RUB</option>
+            <option value="UAH">UAH</option>
+            <option value="PLN">PLN</option>
+            <option value="CZK">CZK</option>
+            <option value="HUF">HUF</option>
+            <option value="RON">RON</option>
+            <option value="BGN">BGN</option>
+            <option value="HRK">HRK</option>
+            <option value="MXN">MXN</option>
+            <option value="BRL">BRL</option>
+            <option value="ARS">ARS</option>
+            <option value="CLP">CLP</option>
+            <option value="COP">COP</option>
+            <option value="PEN">PEN</option>
+            <option value="UYU">UYU</option>
+            <option value="VND">VND</option>
+            <option value="TWD">TWD</option>
+            <option value="ILS">ILS</option>
+            <option value="IRR">IRR</option>
+            <option value="IQD">IQD</option>
+            <option value="JOD">JOD</option>
+            <option value="LBP">LBP</option>
+            <option value="SYP">SYP</option>
+            <option value="YER">YER</option>
+            <option value="AFN">AFN</option>
+            <option value="KZT">KZT</option>
+            <option value="UZS">UZS</option>
+            <option value="KGS">KGS</option>
+            <option value="TJS">TJS</option>
+            <option value="TMT">TMT</option>
+            <option value="MNT">MNT</option>
+            <option value="LAK">LAK</option>
+            <option value="KHR">KHR</option>
+            <option value="MMK">MMK</option>
+            <option value="PGK">PGK</option>
+            <option value="FJD">FJD</option>
+            <option value="SBD">SBD</option>
+            <option value="VUV">VUV</option>
+            <option value="XCD">XCD</option>
+            <option value="XOF">XOF</option>
+            <option value="XAF">XAF</option>
+            <option value="XPF">XPF</option>
+            <option value="BAM">BAM</option>
+            <option value="MKD">MKD</option>
+            <option value="RSD">RSD</option>
+            <option value="GEL">GEL</option>
+            <option value="AMD">AMD</option>
+            <option value="AZN">AZN</option>
+            <option value="BYR">BYR</option>
+            <option value="MDL">MDL</option>
+            <option value="ALL">ALL</option>
+            <option value="ISK">ISK</option>
+            <option value="GHS">GHS</option>
+            <option value="UGX">UGX</option>
+            <option value="TZS">TZS</option>
+            <option value="RWF">RWF</option>
+            <option value="BIF">BIF</option>
+            <option value="MWK">MWK</option>
+            <option value="ZMK">ZMK</option>
+            <option value="ZWD">ZWD</option>
+        </select>
+
+        <p>To</p>
+
+        <img alt="" id="toFlag">
+
+        <select id="To">
+            <option disabled selected>Select Currency</option>
+            <option value="INR">INR</option>
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+            <option value="GBP">GBP</option>
+            <option value="JPY">JPY</option>
+            <option value="CNY">CNY</option>
+            <option value="AUD">AUD</option>
+            <option value="CAD">CAD</option>
+            <option value="CHF">CHF</option>
+            <option value="HKD">HKD</option>
+            <option value="SGD">SGD</option>
+            <option value="SEK">SEK</option>
+            <option value="NOK">NOK</option>
+            <option value="DKK">DKK</option>
+            <option value="NZD">NZD</option>
+            <option value="KRW">KRW</option>
+            <option value="THB">THB</option>
+            <option value="MYR">MYR</option>
+            <option value="IDR">IDR</option>
+            <option value="PHP">PHP</option>
+            <option value="PKR">PKR</option>
+            <option value="BDT">BDT</option>
+            <option value="LKR">LKR</option>
+            <option value="NPR">NPR</option>
+            <option value="AED">AED</option>
+            <option value="SAR">SAR</option>
+            <option value="QAR">QAR</option>
+            <option value="OMR">OMR</option>
+            <option value="KWD">KWD</option>
+            <option value="BHD">BHD</option>
+            <option value="ZAR">ZAR</option>
+            <option value="NGN">NGN</option>
+            <option value="KES">KES</option>
+            <option value="EGP">EGP</option>
+            <option value="MAD">MAD</option>
+            <option value="DZD">DZD</option>
+            <option value="TRY">TRY</option>
+            <option value="RUB">RUB</option>
+            <option value="UAH">UAH</option>
+            <option value="PLN">PLN</option>
+            <option value="CZK">CZK</option>
+            <option value="HUF">HUF</option>
+            <option value="RON">RON</option>
+            <option value="BGN">BGN</option>
+            <option value="HRK">HRK</option>
+            <option value="MXN">MXN</option>
+            <option value="BRL">BRL</option>
+            <option value="ARS">ARS</option>
+            <option value="CLP">CLP</option>
+            <option value="COP">COP</option>
+            <option value="PEN">PEN</option>
+            <option value="UYU">UYU</option>
+            <option value="VND">VND</option>
+            <option value="TWD">TWD</option>
+            <option value="ILS">ILS</option>
+            <option value="IRR">IRR</option>
+            <option value="IQD">IQD</option>
+            <option value="JOD">JOD</option>
+            <option value="LBP">LBP</option>
+            <option value="SYP">SYP</option>
+            <option value="YER">YER</option>
+            <option value="AFN">AFN</option>
+            <option value="KZT">KZT</option>
+            <option value="UZS">UZS</option>
+            <option value="KGS">KGS</option>
+            <option value="TJS">TJS</option>
+            <option value="TMT">TMT</option>
+            <option value="MNT">MNT</option>
+            <option value="LAK">LAK</option>
+            <option value="KHR">KHR</option>
+            <option value="MMK">MMK</option>
+            <option value="PGK">PGK</option>
+            <option value="FJD">FJD</option>
+            <option value="SBD">SBD</option>
+            <option value="VUV">VUV</option>
+            <option value="XCD">XCD</option>
+            <option value="XOF">XOF</option>
+            <option value="XAF">XAF</option>
+            <option value="XPF">XPF</option>
+            <option value="BAM">BAM</option>
+            <option value="MKD">MKD</option>
+            <option value="RSD">RSD</option>
+            <option value="GEL">GEL</option>
+            <option value="AMD">AMD</option>
+            <option value="AZN">AZN</option>
+            <option value="BYR">BYR</option>
+            <option value="MDL">MDL</option>
+            <option value="ALL">ALL</option>
+            <option value="ISK">ISK</option>
+            <option value="GHS">GHS</option>
+            <option value="UGX">UGX</option>
+            <option value="TZS">TZS</option>
+            <option value="RWF">RWF</option>
+            <option value="BIF">BIF</option>
+            <option value="MWK">MWK</option>
+            <option value="ZMK">ZMK</option>
+            <option value="ZWD">ZWD</option>
+        </select>
+
+        <p id="Process">Enter Amount</p>
+        <p id="Answer">Amount: Click the button at the bottom</p>
+        <button id="btn">Get Exchange Rate</button>
+    </main>
+    <footer>
+        <script type="module" src="Script.js"></script>
+        <ol>
+            <li>
+                <a href="https://flagsapi.com">https://flagsapi.com</a> for the flags
+            </li>
+            <li>
+                <a href="https://hexarate.paikama.co">https://hexarate.paikama.co</a> for the rates
+            </li>
+        </ol>
+    </footer>
+
+</body>
+
+</html>

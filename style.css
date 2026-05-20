@@ -1,0 +1,56 @@
+body {
+    background-color: rgb(30, 30, 30);
+}
+
+#catFact {
+    color: violet;
+}
+
+h2 {
+    text-align: center;
+    color: #f1f5f9;
+}
+
+#textEnter {
+    margin-bottom: 10px;
+}
+
+button {
+    position: fixed;
+    bottom: 5px;
+    left: 0px;
+    width: 100%;
+    text-decoration: underline;
+}
+
+button:hover {
+    background-color: #2563eb;
+    transform: scale(1.01);
+    text-decoration: overline;
+    cursor: pointer;
+}
+
+p {
+    color: #94a3b8;
+}
+
+#Answer {
+    color: #22c55e;
+    text-decoration: underline;
+}
+
+#Answer:hover {
+    color: #4ade80;
+    transform: scale(1.01);
+    text-decoration: overline;
+}
+
+footer {
+    position: fixed;
+    bottom: 20px;
+    color: blanchedalmond;
+}
+
+a {
+    color: aliceblue;
+}
